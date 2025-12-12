@@ -31,7 +31,7 @@ When you visit any course page on `kurser.dtu.dk`, a new statistics box will app
 Want to know how the Lazyscore is calculated or what the "Quality Score" means? Check out our detailed guides:
 
 * **[👉 How to Read the Metrics](https://github.com/SalisMaxima/dtu-course-analyzer/wiki/How-to-Read-the-Metrics)** (Explains Lazyscore, Workload, etc.)
-* **[❓ F.A.Q.](https://github.com/SMKIDRaadet/dtu-course-analyzer/wiki/FAQ)** (Common questions about data updates)
+* **[❓ F.A.Q.](https://github.com/SalisMaxima/dtu-course-analyzer/wiki/FAQ)** (Common questions about data updates)
 
 ---
 
