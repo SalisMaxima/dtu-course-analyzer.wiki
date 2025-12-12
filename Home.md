@@ -41,4 +41,20 @@ This is a 100% open-source project maintained by students for students.
 * **Found a bug?** [Open an Issue](https://github.com/SMKIDRaadet/dtu-course-analyzer/issues)
 * **Want to help?** Feel free to fork the repository and submit a Pull Request!
 
-*Maintained by S/M-KID*
+## 🤝 Team
+
+This project is open-source and maintained by students at DTU.
+
+### 🛠️ Lead Maintainers
+* **Salismaxima**
+* **harcker**
+
+### Original Creator
+* **OskarNS**
+
+### ✨ Contributors
+A huge thanks to everyone who has contributed code, fixes, and data updates over the years:
+* **kriskruse**
+* **MTelling**
+* **danielsyd93**
+* **lezuber**
